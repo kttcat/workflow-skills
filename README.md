@@ -2,7 +2,7 @@
 
 Read this in [繁體中文](README.zh-TW.md).
 
-Nine learned workflow skills for Muse — verification, approval, and delivery discipline, learned the hard way.
+Nine workflow skills for Muse: verification, approval and delivery discipline.
 
 These are not tutorials. Eight of them are short rule sets written after a real mistake: a delivery made from memory, an approval claimed without checking, a build reported working that was never run. The ninth, apple-design, is a long-form distillation of Apple's WWDC design talks, not a mistake-driven rule set.
 
