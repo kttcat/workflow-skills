@@ -2,7 +2,7 @@
 
 English 版本請見 [README.md](README.md)。
 
-九支跟 Muse 搭配用的工作流程 skills，講的是查證、批准、交付的紀律——八支是吃過虧之後才寫下來的。
+九支跟 Muse 搭配用的工作流程 skills：查證、批准與交付紀律。
 
 這不是教學文。其中八支 skill 背後都是一次真實失誤：憑印象交件、沒查證就說人家批准了、沒跑過就說 build 沒問題。第九支 apple-design 是 Apple WWDC 設計講座的長篇整理，不是失誤驅動的短規則。
 
